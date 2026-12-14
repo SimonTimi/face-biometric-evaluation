@@ -1,0 +1,15 @@
+{
+  "_about": "Manual corrections applied by add_live_to_workbook.py. live_log.csv itself is never changed.",
+  "transactions": [
+    {"txn_id": "LI0002", "set": {"presenter": "CT 1"}},
+    {"txn_id": "LI0003", "set": {"attack_type": "Zero-effort (other subject)", "presenter": "Simon 1"},
+     "note": "relabelled: originally logged as Lookalike / relative (different person, different gender)"},
+    {"txn_id": "LI0005", "new_txn_id": "LGR001",
+     "set": {"kind": "genuine", "presenter": "Simon 1", "attack_type": "", "condition": "Exaggerated expression (pulling a face)"},
+     "note": "relabelled: originally logged as impostor LI0005 ('silly face') - it was Simon 1 pulling a face as himself"},
+    {"txn_id": "LI0006", "new_txn_id": "LGR002",
+     "set": {"kind": "genuine", "presenter": "Simon 1", "attack_type": "", "condition": "Face mask (medical)"},
+     "note": "relabelled: originally logged as impostor LI0006 ('Mask') - it was Simon 1 wearing a mask over mouth/nose as himself"}
+  ],
+  "participants": {"Simon 1": {"consent": "Self (author)"}}
+}

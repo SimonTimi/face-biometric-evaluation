@@ -1,0 +1,47 @@
+{
+  "engine": "DeepFace",
+  "finished": "2026-11-14T18:49:57",
+  "deepface_version": "0.0.105",
+  "tensorflow_version": "2.21.0",
+  "python": "3.10.12",
+  "os": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "machine": "x86_64, 2 CPU threads",
+  "fei_folder": "/sessions/rcw-014tjtsh3ejxdzlloafxhkwv/fei",
+  "subjects": 200,
+  "configs": [
+    {
+      "config": "ArcFace+yunet",
+      "model": "ArcFace",
+      "detector": "yunet",
+      "distance_metric": "cosine",
+      "default_threshold": 0.68,
+      "templates": 2748,
+      "images": 2800,
+      "extraction_minutes": 5.6
+    },
+    {
+      "config": "ArcFace+opencv",
+      "model": "ArcFace",
+      "detector": "opencv",
+      "distance_metric": "cosine",
+      "default_threshold": 0.68,
+      "templates": 2326,
+      "images": 2800,
+      "extraction_minutes": 6.7
+    },
+    {
+      "config": "Facenet512+yunet",
+      "model": "Facenet512",
+      "detector": "yunet",
+      "distance_metric": "cosine",
+      "default_threshold": 0.3,
+      "templates": 2748,
+      "images": 2800,
+      "extraction_minutes": 6.7
+    }
+  ],
+  "score_type": "Distance",
+  "enrol_image": 11,
+  "impostor_probe_image": 12,
+  "gender_estimated": true
+}
